@@ -1,0 +1,6 @@
+{
+  "name": "Style Baazar FYND Tracker",
+  "description": "Style Baazar Sandy Sir Cluster Online FYND Order Target vs Achievement Performance Tracker",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
